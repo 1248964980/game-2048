@@ -1,21 +1,21 @@
 // 网站配置
 const defaultConfig = {
   // 网站标题
-  webTitle: 'Suika Game – Watermelon Game Online (English)',
+  webTitle: 'Play 2048 Online Free – HTML5 Puzzle & Arcade Games',
   // 网站标题模板
-  metaTitleTemplate: 'Suika Game',
+  metaTitleTemplate: '2048 Game',
   // 网站描述 meta description
-  metaDescription: 'Suika Game – Watermelon Game Online (English): Play free, merge fruits, discover tricks, guides, and high-score tips for the addictive watermelon puzzle game.',
+  metaDescription: 'Play 2048 online free and explore hundreds of HTML5 games including puzzle, arcade, card, idle, word, physics, and multiplayer games.',
   // 网站关键词
-  metaKeywords: 'Suika Game, Watermelon Game, online game, free game, puzzle game',
+  metaKeywords: '2048 online, play 2048, free HTML5 games, puzzle games',
   // 网站邮箱
-  webEmail: 'support@suikagame.me',
+  webEmail: 'support@game-2048.org',
   // 网站地址
-  webUrl: 'suikagame.me',
+  webUrl: 'game-2048.org',
   // 网站 logo
   webLogo: 'logo',
   // 关于我们
-  aboutUs: 'Suika Game is a physics-based puzzle game where you have to deal with space, time, and gravity. Also known as the "Watermelon Game", it is the ultimate combination of strategy and fun with easy-to-understand rules and gameplay.',
+  aboutUs: 'Game-2048.org shares the popular puzzle game 2048 online. The site offers the classic 2048 game in an HTML5 format, allowing for smooth and responsive gameplay on various devices.',
   // 广告验证代码
   adVerificationCode: '',
   // Google AdSense
@@ -31,21 +31,12 @@ const defaultConfig = {
     list_1: { 'data-ad-slot': 'list_1' },
     list_2: { 'data-ad-slot': 'list_2' },
   },
-  
-  // TikTok Pixel Track
-  // ttq: '',
-  // Facebook Track
-  // fbq: '',
-  // Bigo Track
-  // bigo: '',
-  // AdScore
-  // adScore: ''
 }
 
 
 export default {
   localhost: defaultConfig,
- 
+  'game-2048.org': defaultConfig,
 } as {
   [key: string]: WebConfig
 }

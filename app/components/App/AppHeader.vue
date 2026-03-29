@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import * as assets from '~/components/Home/assets';
-
 const appStore = useAppStore()
 const { webConfig } = appStore
 const { smartNavigate, getHref } = useCustomRouting()
@@ -12,6 +10,7 @@ const menuOpened = ref(false)
 // 菜单项
 const MENU_ITEMS = [
   { label: 'Home', path: '/' },
+  { label: 'About Us', path: '/about-us/' },
 ]
 
 // 切换移动端菜单
@@ -32,15 +31,15 @@ function handleItemClick(path: string) {
 </script>
 
 <template>
-  <header class="fixed bg-[#BC7A8A] z-[2001] w-full shadow-sm">
+  <header class="fixed bg-[#EDB252] z-[2001] w-full shadow-sm">
     <div class="h-header flex items-center justify-between px-[20px] md:px-[0px] w-full max-w-[1200px] mx-auto">
       <!-- Logo -->
       <div class="flex flex-row items-center cursor-pointer" @click="smartNavigate('/')">
         <div class="relative shrink-0 h-10 w-10">
-          <img alt="Suika Game Logo" class="block max-w-none size-full object-contain rounded-full" src="/images/logo.jpeg" />
+          <img alt="2048 Game Logo" class="block max-w-none size-full object-contain rounded-full" src="/images/logo.jpeg" />
         </div>
         <p class="font-bold text-xl text-white ml-2">
-          Suika Game
+          2048 Game
         </p>
       </div>
 
@@ -50,7 +49,7 @@ function handleItemClick(path: string) {
           v-for="item in MENU_ITEMS"
           :key="item.path"
           :to="getHref(item.path)"
-          class="text-gray-600 hover:text-orange-500 font-medium transition-colors"
+          class="text-white/80 hover:text-white font-medium transition-colors"
           :class="route.path === item.path ? 'text-white' : ''"
         >
           {{ item.label }}
@@ -66,13 +65,13 @@ function handleItemClick(path: string) {
           v-if="menuOpened"
           name="local:close"
           size="1.5rem"
-          class="text-gray-700"
+          class="text-white"
         />
         <Icon
           v-else
           name="local:menu"
           size="1.5rem"
-          class="text-gray-700"
+          class="text-white"
         />
       </div>
     </div>
@@ -103,7 +102,7 @@ function handleItemClick(path: string) {
               <div
                 v-for="item in MENU_ITEMS"
                 :key="item.path"
-                class="px-4 py-3 text-gray-700 hover:bg-orange-50 hover:text-orange-500 rounded-lg cursor-pointer font-medium transition-colors"
+                class="px-4 py-3 text-gray-700 hover:bg-amber-50 hover:text-amber-600 rounded-lg cursor-pointer font-medium transition-colors"
                 @click="handleItemClick(item.path)"
               >
                 {{ item.label }}
